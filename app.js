@@ -6,6 +6,18 @@ let level=0;
 let highScore = localStorage.getItem("hs") || 0;
 let h2=document.querySelector("h2");
 
+let start = document.querySelector("#start");
+let note = document.querySelector(".note");
+function startGame() {
+    if (!started) {
+        started = true;
+        start.style.display = "none"; // for hiding button
+        note.style.display = "none";
+        levelUP();
+    }
+}
+start.addEventListener("click", startGame);
+
 document.addEventListener("keypress",function(){
     if( started==false){
         console.log("game is started");
@@ -76,6 +88,6 @@ function reset(){
     gameSeq=[];
     userSeq=[];
     level=0;
-
+    start.style.display = "inline-block"; // show button again
 }
 
