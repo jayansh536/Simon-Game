@@ -1,0 +1,46 @@
+*{
+    text-align: center;
+}
+.box1{
+    height: 200px;
+    width: 200px;
+    border: 3px solid black;
+    border-radius: 40px;
+    margin: 10px;
+}
+.boxcontainer{
+    display: flex;
+    width: 500px;
+    height: 500px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: auto;
+    font-family: 'Gill Sans MT';
+}
+.red{
+    background-color: #f28b82;
+
+}
+.green{
+    background-color: #a8e6cf;
+
+}
+.yellow{
+    background-color: #fff3b0;
+
+}
+.purple{
+    background-color: #d7bde2;
+
+}
+.flash{
+    background-color: white;
+}
+h1{
+    font-family:impact;
+    letter-spacing: 8px;
+    word-spacing: 5px;
+}
+h2{
+    font-family: cursive;
+}
